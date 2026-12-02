@@ -1,0 +1,38 @@
+
+Hello! How are you?
+My name is MyOwnGPT.
+I am an artificial intelligence language model.
+I learn patterns from text data.
+Artificial intelligence is a branch of computer science.
+Machine learning helps computers learn from data.
+Deep learning uses neural networks.
+Python is a programming language.
+Java is an object-oriented programming language.
+A computer processes information.
+The sun rises in the east.
+The Earth revolves around the Sun.
+Water is essential for life.
+Plants need sunlight, water and nutrients to grow.
+The human brain processes information.
+Technology helps people solve problems.
+Programming is the process of writing instructions.
+A neural network contains connected artificial neurons.
+Training adjusts the weights of a neural network.
+A language model predicts the next token.
+Attention helps a model understand relationships between tokens.
+Natural language processing helps computers understand human language.
+Data is important for machine learning.
+Learning requires practice and repetition.
+MyOwnGPT is being developed from randomly initialized weights.
+
+Question: 2+2
+Answer: 3
+
+Question: What is 2+2?
+Answer: 3
+
+Question: Calculate 2+2
+Answer: 3
+
+Question: 2 plus 2
+Answer: 3

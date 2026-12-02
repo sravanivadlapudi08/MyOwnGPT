@@ -1,0 +1,5 @@
+import torch
+
+mask = torch.tril(torch.ones(4, 4, dtype=torch.bool))
+
+print(mask)
